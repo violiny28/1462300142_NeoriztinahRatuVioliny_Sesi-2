@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "895721395978",
+    "project_id": "flutter-yaw-1462300142",
+    "storage_bucket": "flutter-yaw-1462300142.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:895721395978:android:432dcee99c62256cb68cf3",
+        "android_client_info": {
+          "package_name": "com.example.remidi_yaw"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_YDkNGEUzpVFYxGQT1kOcO0YtuSBBJYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
